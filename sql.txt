@@ -1,0 +1,38 @@
+16 rows in set (0.170 sec)
+
+MariaDB [school_db]> use school_db;
+Database changed
+MariaDB [school_db]> showtables;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'showtables' at line 1
+MariaDB [school_db]> show tables;
++---------------------+
+| Tables_in_school_db |
++---------------------+
+| admin               |
+| students            |
++---------------------+
+2 rows in set (0.005 sec)
+
+MariaDB [school_db]> describe admin;
++----------+--------------+------+-----+---------+----------------+
+| Field    | Type         | Null | Key | Default | Extra          |
++----------+--------------+------+-----+---------+----------------+
+| id       | int(11)      | NO   | PRI | NULL    | auto_increment |
+| username | varchar(50)  | YES  |     | NULL    |                |
+| password | varchar(225) | YES  |     | NULL    |                |
++----------+--------------+------+-----+---------+----------------+
+3 rows in set (0.175 sec)
+
+MariaDB [school_db]> deascribe students;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'deascribe students' at line 1
+MariaDB [school_db]> describe students;
++---------+--------------+------+-----+---------+----------------+
+| Field   | Type         | Null | Key | Default | Extra          |
++---------+--------------+------+-----+---------+----------------+
+| id      | int(11)      | NO   | PRI | NULL    | auto_increment |
+| name    | varchar(100) | YES  |     | NULL    |                |
+| class   | varchar(20)  | YES  |     | NULL    |                |
+| roll_no | varchar(50)  | YES  |     | NULL    |                |
+| email   | varchar(100) | YES  |     | NULL    |                |
+| phone   | varchar(15)  | YES  |     | NULL    |                |
++---------+--------------+------+-----+---------+----------------+
